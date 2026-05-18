@@ -1,0 +1,148 @@
+/* body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    color: #888;
+    font-weight: 400;
+    margin-bottom: 2rem; }
+
+img {
+    display: block;
+    margin: 0 auto 3rem auto;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(255, 182, 193, 0.25);
+}
+
+.profil p {
+    display: flex;
+    justify-content: flex-start;
+    border-bottom: 1px solid #fff0f5;
+    padding: 12px 0;
+    margin: 0;
+}
+
+.profil b {
+    min-width: 180px;
+    color: #ffb6c1;
+}
+
+h2 {
+    margin-top: 3rem;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+ul li {
+    background: #fff0f5;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.deskripsi {
+    margin-top: 2rem;
+    padding: 20px;
+    background: #1a1a1a;
+    color: #ffffff;
+    border-radius: 15px;
+    text-align: center;
+    font-style: italic;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 20px 0;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-content p {
+    font-size: 0.75rem;
+    margin: 0;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.footer-links {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links span {
+    color: #ffb6c1;
+}
+
+.footer-links span:not(:last-child)::after {
+    content: "|";
+    color: #444;
+    margin-left: 15px;
+}
+
+@media (max-width: 600px) {
+    .container { margin: 2rem auto; }
+    h1 { font-size: 1.6rem; }
+    .footer-links { gap: 10px; }
+}
+ */
